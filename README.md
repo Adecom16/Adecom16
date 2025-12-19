@@ -31,8 +31,6 @@ Hello there! I'm Adefokun Israel, a passionate software and blockchain engineer.
 ![Foundry](https://img.shields.io/badge/Foundry-000000?style=for-the-badge)
 ![AWS](https://img.shields.io/badge/aws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-### Familiar / Exposure
 ![Cairo](https://img.shields.io/badge/Cairo-000000?style=for-the-badge)
 ![Move](https://img.shields.io/badge/Move-4A4A4A?style=for-the-badge)
 ![Ink!](https://img.shields.io/badge/Ink!-000000?style=for-the-badge)
